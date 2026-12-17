@@ -50,6 +50,11 @@
       "tag_object": "c446d7095a8e1e0b7371d5cdd944007aeff6999e",
       "commit": "dea320c68877cb306ef3477be93f2177162053ce",
       "tree": "6e4f42b56dd562db44d0e7ef1d642dd6f3ce46ed"
+    },
+    "v1.2.0-rc.13": {
+      "tag_object": "d8b55aa6b5e9887ac1e3b9eb4043fc3575f00efe",
+      "commit": "993fdd297ac932c75f155c3695116225c7b88266",
+      "tree": "6aa8df26bf12f266dcd7e57696113458275cfb26"
     }
   }
 }
